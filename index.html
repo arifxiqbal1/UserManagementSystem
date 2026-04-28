@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Management</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>User Management System</h1>
+
+    <!-- Form -->
+    <div class="form">
+        <input type="hidden" id="userId">
+
+        <input type="text" id="name" placeholder="Enter name">
+        <input type="email" id="email" placeholder="Enter email">
+
+        <button onclick="saveUser()">Save User</button>
+    </div>
+
+    <!-- Search -->
+    <div class="search">
+        <input type="number" id="searchId" placeholder="Search by ID">
+        <button onclick="searchUser()">Search</button>
+        <button onclick="loadUsers()">Show All</button>
+    </div>
+
+    <!-- Error -->
+    <p id="error" class="error"></p>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="userTable"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
